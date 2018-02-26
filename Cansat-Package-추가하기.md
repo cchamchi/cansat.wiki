@@ -24,4 +24,5 @@ https://github.com/cchamchi/arduinoPackages/releases/download/index/package_cans
 
 이제 툴/보드 를 선택하시면 설치된 cansat package가 보이게 됩니다 
 Cansat(USB Atmega128 11M)을 선택하시면 됩니다. 
+
 ![](https://github.com/cchamchi/images/blob/master/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202018-02-26%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%2011.38.31.png)

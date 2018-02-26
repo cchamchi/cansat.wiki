@@ -5,4 +5,6 @@
 
 Roll/Pitch/Yaw값으로 출력되는 것을 볼수 있습니다. 
 
+![](http://www.chrobotics.com/wp-content/uploads/2012/11/Inertial-Frame.png)
+
 

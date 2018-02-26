@@ -27,4 +27,28 @@ https://github.com/cchamchi/cansat/blob/master/libraries/cansat/examples/IMUtest
 
 클릭하면 자동으로 processing이 실행 됩니다. (`processing 을 먼저 설치해야 합니다`)
 
+## compass프로그램 수정하기
+
+cansat과 노트북의 processing이 시리얼 포트로 데이터를 주고 받습니다.
+따라서 노트북마다 시리얼 포트가 다르게 설정됩니다.
+
+compass프로그램 내의 시리얼 포트를 cansat의 시리얼 포트로 수정해야 합니다. 
+compass프로그램의 setup() 코드를 보시면(아두이노 setup 아닙니다.)
+
+port = new Serial(this, "/dev/cu.usbserial-AL029OU2", 115200); 
+
+위에서 "/dev/cu.usbserial-AL029OU2" 을 해당 COM포트로 수정하세요 
+가령 cansat이 COM3 과 연결 되었다면
+
+ "COM3"
+
+으로 수정하시면 됩니다. 대문자 주의하세요
+
+다 되었다면 아래 그림처럼 보이게 됩니다. 
+
+![](https://github.com/cchamchi/images/blob/master/compass.png)
+
+왼쪽 그림에서 수평선 숫자가 Roll, 빨간색 화살표가 가리키는 숫자가 pitch
+오르쪽 컴파스의 Azimuth값이 yaw입니다. 
+
 

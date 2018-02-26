@@ -19,6 +19,6 @@ https://github.com/cchamchi/arduinoPackages/releases/download/index/package_cans
 
 ##  cansat 패키지 추가하기
 다시 상단 "툴" 메뉴/보드/보드매니저 를 선택하시고 검색 란에 cansat 이라고 치면 cansat package가 보이고
-설치를 진행하시면 됩니다. 
+최신 버전으로 설치를 진행하시면 됩니다. 
 ![](https://github.com/cchamchi/images/blob/master/boardcan.PNG)
 

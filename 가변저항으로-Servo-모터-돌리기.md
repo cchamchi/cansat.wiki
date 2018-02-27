@@ -15,6 +15,46 @@
 우선 아래와 같이 연결해 주세요
 
 ![](https://github.com/cchamchi/images/blob/master/a0_sevo1.png)
-![](https://github.com/cchamchi/images/blob/master/a0_sevo2.png)
+
+![](https://github.com/cchamchi/images/blob/master/a0_servo2.png)
 
 서보 모터는 캔위성의 DTLM0에 가변저항은 ATLM0에 연결합니다. 
+
+## SW 설명
+파일/예제/cansat/A0_Servo를 선택합니다.
+
+    #include <Servo.h>
+    
+    int varResisterPins=0;
+    Servo myServo;
+    
+    void setup() {
+      //attach servo ro DTLM0:
+      myServo.attach(D0);
+      //variable Resister set up as input
+      pinMode(varResisterPins,INPUT);
+      //Serial monitor;
+      Serial.begin(9600);
+    }
+    
+    void loop() {
+      int value;
+      int angle;
+      // Read varResister
+      value=analogRead(varResisterPins);
+      
+      //print Resister value to Serial monitor
+      Serial.print("Resister value is\t");
+      Serial.println(value);
+    
+      //mapping Resister value(0~1023) to servo angle(0~180)
+      angle=map(value,0,1023,0,180);
+      
+      // rotate the servo
+      myServo.write(angle);
+      
+      //wait until to rotate the servo motor
+      delay(50);
+      
+    
+    }

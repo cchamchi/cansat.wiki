@@ -12,7 +12,7 @@
  
 
 ## HW연결
-우선 아래와 같이 연결해 주세요
+아래와 같이 연결해 주세요
 
 ![](https://github.com/cchamchi/images/blob/master/a0_sevo1.png)
 

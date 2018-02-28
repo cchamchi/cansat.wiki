@@ -23,6 +23,8 @@ yaw 값은 10이 됩니다. 이때 서보 모터가 방향을 유지하려면 90
 
 수평 서보 모터도 같은 원리가 되겠죠?
 
+https://github.com/cchamchi/cansat/blob/master/libraries/cansat/examples/IMU_Servo1/IMU_Servo1.ino
+
     #include <CansatDebug.h>
     #include <CansatIMU.h>
     #include <CansatSystem.h>

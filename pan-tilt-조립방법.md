@@ -29,7 +29,6 @@ pan의 바닥에 넣을 혼을 가공합니다.
 아래 그림과 같이 바닥 부품과 혼을 고정합니다. 
 
 ![](https://github.com/cchamchi/images/blob/master/pan4.png)
-
 ![](https://github.com/cchamchi/images/blob/master/pan5.png)
 
 pan과 바닥을 연결합니다. 이때 서보 모터의 각도가 매우 중요합니다. 

@@ -14,7 +14,10 @@ z축 yaw 값으로 수평 서보 모터를 제어합니다.
       hAngle=map(gyro[2],-40,40,170,10);
 
 이 부분이 IMU값을 서보모터의 각도로 변환하는 부분입니다.
+
 mapping 방식을 변환하면 움직임 변화량을 조절할수 있습니다.
+
+Serial monitor에 찍히는 yaw값을 보고 0 도를 향하게 돌려 줍니다.
 
     #include <CansatDebug.h>
     #include <CansatIMU.h>

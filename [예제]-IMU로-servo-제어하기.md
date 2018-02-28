@@ -19,6 +19,8 @@ mapping 방식을 변환하면 움직임 변화량을 조절할수 있습니다.
 
 Serial monitor에 찍히는 yaw값을 보고 0 도를 향하게 돌려 줍니다.
 
+https://github.com/cchamchi/cansat/blob/master/libraries/cansat/examples/IMU_Servo/IMU_Servo.ino
+
     #include <CansatDebug.h>
     #include <CansatIMU.h>
     #include <CansatSystem.h>

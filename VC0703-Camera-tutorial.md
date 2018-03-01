@@ -50,3 +50,7 @@ USB 케이블로 연결된 노트북의 coom tool과 연결할수 있습니다.
       while (Serial.available()) Serial1.write(Serial.read());
       while (Serial1.available()) Serial.write(Serial1.read());
     }
+
+이제 VC0706 Comm tool소프트웨어를 다운로드하여 설치합니다(아래 다운로드 섹션 참조). 소프트웨어를 시작하고 cansat의 COM포트를 선택합니다.
+
+http://www.adafruit.com/datasheets/VC0706CommTool(EN)%20Setup%20V1-00.exe

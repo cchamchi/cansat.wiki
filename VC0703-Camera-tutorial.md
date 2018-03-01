@@ -51,6 +51,14 @@ USB 케이블로 연결된 노트북의 coom tool과 연결할수 있습니다.
       while (Serial1.available()) Serial.write(Serial1.read());
     }
 
-이제 VC0706 Comm tool소프트웨어를 다운로드하여 설치합니다(아래 다운로드 섹션 참조). 소프트웨어를 시작하고 cansat의 COM포트를 선택합니다.
+이제 VC0706 Comm tool소프트웨어를 다운로드하여 설치합니다(아래 링크). 소프트웨어를 시작하고 cansat의 COM포트를 선택합니다.
 
 http://www.adafruit.com/datasheets/VC0706CommTool(EN)%20Setup%20V1-00.exe
+
+다음으로 눌러야 할 버튼은 FB_CTRL하단에 있습니다.
+
+이것은 꽤 많은 패널이지만, 우리는 이것을 사용하여 디버깅에 좋은 카메라에서 직접 이미지를 얻을 수 있다.
+* 카메라 방향을 사진 찍을 대상을 가리키도록 하십시오
+* 프레임 버퍼를 고정하기 위해 Stop CFBuf버튼을 누릅니다.
+* Sel File을 클릭하여 JPG를 다른 이름으로 저장할 파일을 선택합니다.
+* 다음으로 Read(SelFile)를 눌러 카메라에서 이미지를 읽어 옵니다.

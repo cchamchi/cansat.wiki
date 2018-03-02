@@ -32,8 +32,8 @@ cansat serial 포트로 camera( serial1) 데이터를  passthru 하여 찍었습
 
 
 # Using CommTool
-윈도우 유틸리티인 comm tool을 사용하려면 카메라에 대한 직렬 링크를 설정해야 합니다. 제안하는 두가지 방법이 있습니다. 하나는 FTDI나 다른 USB/FTDI시리얼 변환기 같은 것을 사용하는 것이다. cansat에 passthru 스케치를 업로드하여 camera의 데이터를 serial port로 passthru하여
-USB 케이블로 연결된 노트북의 coom tool과 연결할수 있습니다.
+윈도우 유틸리티인 comm tool을 사용하려면 카메라에 대한 직렬 링크를 설정해야 합니다. 제안하는 두가지 방법이 있습니다. 하나는 FTDI나 다른 USB/FTDI시리얼 변환기 같은 것을 사용하는 것입니다. 다른 하나는 cansat에 passthru 스케치를 업로드하여 camera의 데이터를 serial port로 passthru하여
+USB 케이블로 연결된 노트북의 coom tool과 연결하여 사진을 캡쳐 할수 있습니다. 
 
 
     #include <VC0703.h>
@@ -53,6 +53,7 @@ USB 케이블로 연결된 노트북의 coom tool과 연결할수 있습니다.
 이제 VC0706 Comm tool소프트웨어를 다운로드하여 설치합니다(아래 링크). 소프트웨어를 시작하고 cansat의 COM포트를 선택합니다.
 
 http://www.adafruit.com/datasheets/VC0706CommTool(EN)%20Setup%20V1-00.exe
+오른쪽 
 
 다음으로 눌러야 할 버튼은 FB_CTRL하단에 있습니다.
 

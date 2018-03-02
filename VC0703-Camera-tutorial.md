@@ -25,7 +25,9 @@
 * Communication: 3.3V TTL (Three wire TX, RX, GND)
 
 # Sample Images
-여기에 두개의 예시 이미지가 있습니다. 하나는 흐린 날에 밖에서 찍은 것이고, 하나는 맑은 날 안에서 찍은 것입니다.
+comm tool(아래 다운로드 링크참조) 을 사용하여 캡쳐한 사진입니다.
+cansat serial 포트로 camera( serial1) 데이터를  passthru 하여 찍었습니다.
+![](https://github.com/cchamchi/images/blob/master/snap.jpg)  
 
 
 

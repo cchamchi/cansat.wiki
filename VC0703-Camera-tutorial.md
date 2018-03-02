@@ -24,7 +24,7 @@
 * Baud rate: Default 38400 (the datasheet claims you can change the baud rate with a command but it does not work reliably)
 * Current draw: 75mA
 * Operating voltage: DC +5V
-* Communication: 3.3V TTL (Three wire TX, RX, GND)
+* Communication: 5V TTL (Three wire TX, RX, GND)
 
 # Sample Images
 comm tool(아래 다운로드 링크참조) 을 사용하여 캡쳐한 사진입니다.

@@ -39,6 +39,10 @@ EBIMU의 동작모드를 컨트롤하는 방법입니다.
 
 ## Command code list
 
+ Default셋팅을 참고하여 셋팅을 변경하면 됩니다.
+
+가령 현재 output data format은 ASCII,115200,Euler angle 인데, 
+
 ![](https://github.com/cchamchi/images/blob/master/ebimucommand1.png)
 
 ![](https://github.com/cchamchi/images/blob/master/ebimucommand2.png)

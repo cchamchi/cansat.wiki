@@ -25,3 +25,19 @@
 * 넓은 범위의 통신 속도 지원 : 9600bps ~ 921600bps
 * 모든설정은 내부 비휘발성메모리에 저장되어 전원 투입시 캘리브레이션 없이 즉시 사용가능
 * 입력전압 : 3.3V ~ 7V
+
+# Output data format(ASCII)
+아래 그림 처럼 시작(SOL,Start Of Line)은 "*"(0x2A)로 끝은(EOL,End Of Line)은 "CR LF" (0x0D 0x0A)로 끝나고 그 사이에 쉼표 ","로 구분합니다.
+
+![](https://github.com/cchamchi/images/blob/master/ebimuasciiformat.png)
+
+# Command & Response format
+
+EBIMU의 동작모드를 컨트롤하는 방법입니다. 
+
+![](https://github.com/cchamchi/images/blob/master/ebimuacommand.png)
+
+## Command code list
+![](https://github.com/cchamchi/images/blob/master/ebimuacommand.png)
+
+![](https://github.com/cchamchi/images/blob/master/ebimuacommand.png)

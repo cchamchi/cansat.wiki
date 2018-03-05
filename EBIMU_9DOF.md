@@ -35,10 +35,12 @@
 
 EBIMU의 동작모드를 컨트롤하는 방법입니다. 
 
-![](https://github.com/cchamchi/images/blob/master/ebimuacommand.png)
+![](https://github.com/cchamchi/images/blob/master/ebimucommand.png)
 
 ## Command code list
 
-![](https://github.com/cchamchi/images/blob/master/ebimuacommand1.png)
+![](https://github.com/cchamchi/images/blob/master/ebimucommand1.png)
 
-![](https://github.com/cchamchi/images/blob/master/ebimuacommand2.png)
+![](https://github.com/cchamchi/images/blob/master/ebimucommand2.png)
+
+

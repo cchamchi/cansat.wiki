@@ -16,5 +16,5 @@ USB-UART를 EBIMU와 연결하고 노트북에서 하이퍼터미널(시리얼 �
 
 노트북 <-> 아두이노 <->  EBIMU 통신을 하려면 2개의 시리얼 포트가 필요합니다. 이런 문제를 위해서 SW serial port 라이브러리가 제공됩니다.
 
-노트북 <HW serial> 아두이노 <SW serial>  EBIMU 이렇게 연결하고 아두이노는 양쪽을 시리얼 데이터를 통과(passthru) 시켜주기만 하면 됩니다.
+노트북 <-HW serial-> 아두이노 <-SW serial->EBIMU 이렇게 연결하고 아두이노는 양쪽을 시리얼 데이터를 통과(passthru) 시켜주기만 하면 됩니다.
 

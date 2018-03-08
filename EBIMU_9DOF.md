@@ -1,5 +1,5 @@
 캔 위성에 장착된 IMU는 이투박스(http://www.e2box.co.kr/)에서 만든 제품입니다. 홈페이지를 방문하시면 많은 기술자료를 볼수 있습니다.
-[ EBIMU_9DOFv2 자료 다운로드 ](https://drive.google.com/file/d/0Bx2YcNHxctylX2R4eS11N3dVSEU/view)
+[ EBIMU_9DOFv3 자료 다운로드 ](http://www.e2box.co.kr/category/%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%20%EB%B0%8F%20%EC%9E%90%EB%A3%8C/EBIMU-9DOFV3)
 
 # Feature
 ![](https://github.com/cchamchi/images/blob/master/ebimu.png)

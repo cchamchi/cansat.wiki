@@ -63,6 +63,9 @@ SW serial은 rx, tx port 를 사용자 임의 대로 변경 가능합니다.
 
 시리얼 모니터를 열고 (115200) 데이터가 나오는지 봅시다. 데이터가 너무 빨리 나옵니다. 1초에 100번이 초기 세팅입니다.
 아래 명령어를 시리얼 포트의 입력창에 써서 데이터 간격을 1초에 한번으로 셋팅합니다.
+자세한 명령어 설명은 아래 위키를 참고하여 셋팅해 주세요
+
+[EBIMU 매뉴얼](https://github.com/cchamchi/cansat/wiki/EBIMU_9DOF)
 
     <sor1000>
 
@@ -86,6 +89,3 @@ EBIMU를 45도 쯤 기울이면 2축이 값이 벡터 합에 의해 중력 가�
 
 셋팅된 EBIMU를 캔위성에 장착합니다. 
 
-다른 셋팅을 바꾸고 싶으시면 아래 위키를 참고하여 셋팅해 주세요
-
-[EBIMU 매뉴얼](https://github.com/cchamchi/cansat/wiki/EBIMU_9DOF)

@@ -45,6 +45,8 @@ EBIMU의 동작모드를 컨트롤하는 방법입니다.
  Default셋팅을 참고하여 셋팅을 변경하면 됩니다.
 
 가령 현재 output data format은 ASCII,115200,Euler angle 인데, 
+세팅을 바꾸려면 아래 위키를 참고하세요 
+[EBIMU 셋팅 바꾸기](https://github.com/cchamchi/cansat/wiki/EBIMU-%EC%85%8B%ED%8C%85%EA%B0%92-%EB%B0%94%EA%BE%B8%EA%B8%B0)
 
 ![](https://github.com/cchamchi/images/blob/master/ebimucom.png)
 

@@ -35,7 +35,7 @@ SW serial은 rx, tx port 를 사용자 임의 대로 변경 가능합니다.
 
 아래 코드를 다운 로드합니다.
 
-#include <SoftwareSerial.h>
+    #include <SoftwareSerial.h>
     
     SoftwareSerial mySerial(10, 11); // RX, TX
     

@@ -31,6 +31,9 @@
 
 ![](https://github.com/cchamchi/images/blob/master/ebimuasciiformat.png)
 
+데이터 출력 순서는 아래 그림과 같습니다. 
+
+![](https://github.com/cchamchi/images/blob/master/ebimudata.png)
 # Command & Response format
 
 EBIMU의 동작모드를 컨트롤하는 방법입니다. 
@@ -43,8 +46,8 @@ EBIMU의 동작모드를 컨트롤하는 방법입니다.
 
 가령 현재 output data format은 ASCII,115200,Euler angle 인데, 
 
-![](https://github.com/cchamchi/images/blob/master/ebimucommand1.png)
+![](https://github.com/cchamchi/images/blob/master/ebimucom.png)
 
-![](https://github.com/cchamchi/images/blob/master/ebimucommand2.png)
+
 
 

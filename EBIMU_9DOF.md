@@ -33,7 +33,7 @@
 
 데이터 출력 순서는 아래 그림과 같습니다. 
 
-![](https://github.com/cchamchi/images/blob/master/ebimudata.png)
+![](https://github.com/cchamchi/images/blob/master/ebimufata.png)
 # Command & Response format
 
 EBIMU의 동작모드를 컨트롤하는 방법입니다. 

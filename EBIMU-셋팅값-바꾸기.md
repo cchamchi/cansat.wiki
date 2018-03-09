@@ -85,3 +85,7 @@ EBIMU를 45도 쯤 기울이면 2축이 값이 벡터 합에 의해 중력 가�
     <sor10>
 
 셋팅된 EBIMU를 캔위성에 장착합니다. 
+
+다른 셋팅을 바꾸고 싶으시면 아래 위키를 참고하여 셋팅해 주세요
+
+[EBIMU 매뉴얼](https://github.com/cchamchi/cansat/wiki/EBIMU_9DOF)

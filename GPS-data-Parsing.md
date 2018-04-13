@@ -40,7 +40,7 @@ https://github.com/cchamchi/cansat/wiki/Cansat-Package-install
 각각의 의미는 
 http://navspark.mybigcommerce.com/content/NMEA_Format_v0.1.pdf  문서를 참고하세요
 
-우리는 GNGGA 정보를 이용할 것입니다. GGA정보는 동일하니 아래 GPGGA포멧을 봅시다
+우리는 GGA,RMC,VTG 정보를 이용할 것입니다. GGA정보는 동일하니 아래 GPGGA포멧을 봅시다
 
 ![](https://github.com/cchamchi/images/blob/master/GPGGA.png)
 

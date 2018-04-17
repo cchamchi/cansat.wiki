@@ -89,4 +89,7 @@ of Device) 정보를 표시합니다. 검색대기상태에 있는 블루투스 
 
 https://play.google.com/store/apps/details?id=com.ft.multi.serial&hl=ko 참고
 
+![](https://github.com/cchamchi/images/blob/master/j_9ajUd018svc11jib5rulmdmz_j867zq.jpg)
+
+
 

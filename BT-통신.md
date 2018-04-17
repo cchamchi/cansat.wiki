@@ -85,4 +85,8 @@ of Device) 정보를 표시합니다. 검색대기상태에 있는 블루투스 
 한번 연결된 BT모듈의 주소는 기억되어 있어서 재 연결시에는 atd 라고만 치면 간단히 연결된다. 
 
 
+안드로이드 폰에 아두이노,하이퍼터미널(multi_terminal)을 설치하면 핸드폰에서 쉽게 로깅이 가능합니다. 
+
+https://play.google.com/store/apps/details?id=com.ft.multi.serial&hl=ko 참고
+
 

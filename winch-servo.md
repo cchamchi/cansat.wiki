@@ -25,7 +25,7 @@ S125-6T 서보 모터는 servo.write(0)를 쓸경우 한쪽 방향으로 3바퀴
       CansatSystemInit();  
       // Init Servo
       winch.attach(D0);
-      winch.write(0);
+      winch.writeMicroseconds(1500);  // neutral position
       delay(20);
     
       // Init BT
@@ -42,7 +42,7 @@ S125-6T 서보 모터는 servo.write(0)를 쓸경우 한쪽 방향으로 3바퀴
       if(Serial.available()){
         long angle = Serial.parseInt();
         if(angle!=0){
-          winch.write(angle);
+          winch.writeMicroseconds(angle);  //900~2100 microsecond
           Serial.println(angle);
         }    
       }

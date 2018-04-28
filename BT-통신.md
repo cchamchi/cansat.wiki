@@ -51,7 +51,7 @@ AT command 기반의 명령을 사용하여 모듈을 제어 할수 있다. 아�
 
 우선 어댑터의 속도를 Dip 스위치로 셋팅한다. 4개의 스위치가 있는데 위쪽 2개를 ON으로 아래쪽 2개를 OFF 로 위치시킨다.
 
-어댑터를 PC에 연결하고 COM port를 확인한다.(장치관리자). USB드라이버가 없다면 http://www.ftdichip.com/Drivers/VCP.htm 에서 다운 받는다. 자세한 셋팅은 http://disk.chipsen.com/download/manual/manual_sd1000u_chipsen.pdf를 참고한다.
+어댑터를 PC에 연결하고 COM port를 확인한다.(장치관리자). USB드라이버가 없다면 http://www.ftdichip.com/Drivers/VCP.htm 에서 다운 받는다. 자세한 셋팅은 http://disk.chipsen.com/download/manual/manual_sd1000u_chipsen.pdf 를 참고한다.
 
 하이퍼 터미널 대신에 arduino IDE의 시리얼 모니터를 사용하여 셋팅해 보자. Arduino IDE의 툴/포트 를 위에서 확인한 COM port로 맞춘다.
 터미널 속도를 115200 로 맞춘다. Both NL&CR임을 확인하세요.

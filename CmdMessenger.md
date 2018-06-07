@@ -4,7 +4,7 @@
 
 https://github.com/thijse/Arduino-CmdMessenger
 
-기본 적인 구조는 아래 그림과 같다. 시리얼 포트를 통해 CmdID,para1,para2...paraN 의 형태로 command를 주고 받는다
+기본 적인 구조는 아래 그림과 같다. 시리얼 포트를 통해 CmdID,para1,para2...paraN; (끝에 세미콜론) 의 형태로 command를 주고 받는다
 
 ![](https://github.com/cchamchi/images/blob/master/cmdmessenger.png)
 

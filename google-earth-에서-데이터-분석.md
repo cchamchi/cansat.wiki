@@ -53,5 +53,79 @@ longitude(경도)latutude(위도),altitude(고도) 순서이다. North, East는 
 
 [TimeStamp_cansat20180623](https://github.com/cchamchi/images/blob/master/TimeStamp_cansat20180623.kml)
 
+# 경로
+
+캔위성은 고도에 따라 변하는 경로를 3차원으로 보아야 하기에 위의 예제는 부족하다. 
+
+노란색 선과 녹색 벽으로 경로를 그려 보자
+
+    <Style id="yellowLineGreenPoly">
+       <LineStyle>
+         <color>7f00ffff</color>
+         <width>4</width>
+       </LineStyle>
+     <PolyStyle>
+         <color>7f00ff00</color>
+     </PolyStyle>
+    </Style> 
+    <Placemark>
+      <name>Absolute Extruded</name>
+      <description>Transparent green wall with yellow outlines</description>
+      <styleUrl>#yellowLineGreenPoly</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>absolute</altitudeMode>
+        <coordinates> 127.0653457,37.2894706,162.2
+        127.0653686,37.2894783,150.5
+        127.0653991,37.2894821,140.4
+        127.0654373,37.289505,131.2
+        127.0654754,37.2895202,123.7
+        127.0654983,37.2895202,118
+        127.0655364,37.289505,113.3
+        127.0655593,37.289463,111.2
+        127.0655899,37.2894172,110.1
+        127.065628,37.2893867,108.3
+        127.0656661,37.2893524,107
+        127.0657043,37.2893257,105.7
+        127.0657577,37.2893066,104
+        127.0657958,37.289299,102.7
+        127.0658187,37.2893142,101
+        127.0657958,37.2893142,99.1
+        127.0657958,37.2892837,97
+        127.065834,37.2892532,95.5
+        127.0658798,37.2892379,93.9
+        127.0659332,37.2892303,92.4
+        127.0660018,37.2892341,91.5
+        127.0660247,37.2892532,90.3
+        127.0660247,37.2892646,88.6
+        127.0660018,37.2892532,86.7
+        127.0660018,37.2892227,85.3
+        127.0660018,37.2891921,83.9
+        127.0660018,37.2891616,82.6
+        127.0660018,37.2891387,81.4
+        127.0659713,37.2891349,80
+        127.0659713,37.289154,77.9
+        127.0659713,37.2891845,76.3
+        127.0659866,37.2892189,75.1
+        127.0659866,37.2892494,73.6
+        127.0659713,37.2892646,72.3
+        127.0659561,37.289257,72.4
+        127.0659561,37.2892608,72.6
+        127.0659561,37.289257,72.5
+        127.0659561,37.289257,72.3 </coordinates>
+      </LineString> 
+    </Placemark>
 
 
+
+최종으로 두가지 방법을 합친 xml이다 [경로 + 지점](https://github.com/cchamchi/images/blob/master/Flight%20path_cansat20180623.kml)
+
+# google earth에서 xml보기
+ 
+ [google earth](https://earth.google.com/) 를 클릭하여 웹에서 실행한다. chrome 을 쓰길 권장한다.
+
+왼쪽 메뉴에서 My place를 선택하고 import kml file 을 눌러 업로드 한다. 처음에는 My place 밑에 보이는 setting에서 
+kml upload를 enable 해야 한다. 
+
+그럼 굿럭

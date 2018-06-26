@@ -4,7 +4,7 @@
 
 자세한 설명은 [여기](https://developers.google.com/kml/documentation/?hl=ko)를 참고하세요
 
-그중에서  [시간 및 애니메이션 기능](https://developers.google.com/kml/documentation/time?hl=ko)을 이용해서 비행 경로를 분석해 본다.
+그중에서  [시간 및 애니메이션 기능](https://developers.google.com/kml/documentation/time?hl=ko)과 경로 기능을 이용해서 비행 경로를 분석해 본다.
 
 # 경로를 따라 이동하는 위치 지점 표시
 

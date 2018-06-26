@@ -9,3 +9,5 @@ https://opale-paramodels.com/notices/Steven_manual_2.pdf
 낙하산 접는 법
 
 https://www.youtube.com/watch?v=xJDRJrjFvzM
+
+https://www.youtube.com/watch?v=fmyAn_XfoXA

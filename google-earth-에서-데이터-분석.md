@@ -6,7 +6,7 @@
 
 그중에서  [시간 및 애니메이션 기능](https://developers.google.com/kml/documentation/time?hl=ko)을 이용해서 비행 경로를 분석해 본다.
 
-## 경로를 따라 이동하는 위치 지점 표시
+# 경로를 따라 이동하는 위치 지점 표시
 
 
 
@@ -48,4 +48,10 @@
     </Placemark>
 
 longitude(경도)latutude(위도),altitude(고도) 순서이다. North, East는 양수로, 반대는 음수로 적는다.
+
+이 예제는 실제 캔위성이 낙하는 데이터로 만들어 보았다. 
+
+[TimeStamp_cansat20180623](https://github.com/cchamchi/images/blob/master/TimeStamp_cansat20180623.kml)
+
+
 

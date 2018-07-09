@@ -10,8 +10,8 @@
 
 
 
-### 큰 뼈대 
-아래와 같은 큰 뼈대 속에 내용을 넣으면 된다.
+### KML root
+아래와 같은 KML root 속에 내용을 넣으면 된다.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <kml xmlns="http://www.opengis.net/kml/2.2">

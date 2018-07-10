@@ -49,3 +49,92 @@
 자 여기 까지 이해가 가는가? 
 
 이제는 csv를 읽고 row 마다 placemark를 append해주면 된다. 
+
+placemark 에 앞서 약간의 꾸미기 과정을 해보자
+
+### name 만들기
+
+    <name>Cansat Flight path</name>
+kml의 이름이 나오게 한다. 
+
+     nameElement = kmlDoc.createElement('name')
+     nameElement.appendChild(kmlDoc.createTextNode('Cansat Flight path'))
+     documentElement.appendChild(nameElement)
+
+참 쉽죠잉..
+
+### 아이콘 스타일 만들기
+이 문구를 쓰지 않으면 엄청 큰 노랑 압정핀이 지도에 그려진다. 아이콘을 바꾸고 싶으면 아래 png 파일의 이름을 바꾸면 된다.
+
+음.. 객체가 좀 많쿤... 그래도 찬찬히 하나씩 해보자
+
+    <Style id="hiker-icon">
+     <IconStyle>
+       <Icon>
+         <href>http://maps.google.com/mapfiles/kml/pal4/icon49.png</href>
+       </Icon>
+       <hotSpot x="0" y=".5" xunits="fraction" yunits="fraction"/>
+     </IconStyle>
+    </Style>
+
+웬지 쉬운 에디터가 있을꺼 같다..
+
+    styleIdElement = kmlDoc.createElement('Style')
+    styleIdElement.setAttribute('id','hiker-icon')
+    documentElement.appendChild(styleIdElement)
+  
+    iconStyleElement = kmlDoc.createElement('IconStyle')
+    styleIdElement.appendChild(iconStyleElement)
+  
+    iconElement = kmlDoc.createElement('Icon')
+    iconStyleElement.appendChild(iconElement)
+   
+    hrefElement = kmlDoc.createElement('href')
+    hrefElement.appendChild(kmlDoc.createTextNode('http://maps.google.com/mapfiles/kml/pal4/icon49.png'))
+    iconElement.appendChild(hrefElement)
+  
+    hotSpotElement = kmlDoc.createElement('hotSpot')
+    hotSpotElement.setAttribute('x','0')
+    hotSpotElement.setAttribute('y','.5')
+    hotSpotElement.setAttribute('xunits','fraction')
+    hotSpotElement.setAttribute('yunits','fraction')
+    iconStyleElement.appendChild(hotSpotElement)
+
+### Placemark
+
+여기가 메인 루프라 하겠다. 아래의 형태로 만들어 보다
+
+    <Placemark>
+      <styleUrl>#hiker-icon</styleUrl>
+      <Point>
+        <coordinates>127.10637,37.301155,81.8</coordinates>
+      </Point>
+    </Placemark>
+
+placemark요소, styleUrl 요소, Point요소를 만들고 csv에서 위도,경도,고도를 읽어 보자
+
+    def extractCoord(row):
+      # This extracts an address from a row and returns it as a string. This requires knowing
+      # ahead of time what the columns are that hold the address information.
+      return '%s,%s,%s' % (row['longitude'], row['latitude'], row['altitude'])
+
+    def createPlacemark(kmlDoc, row, order):
+      # This creates a  element for a row of data.
+      # A row is a dict.
+      placemarkElement = kmlDoc.createElement('Placemark')
+      
+      #timeStampElement = kmlDoc.createElement('TimeStamp')
+      #placemarkElement.appendChild(timeStampElement)
+      
+      styleUrlElement = kmlDoc.createElement('styleUrl')
+      styleUrlElement.appendChild(kmlDoc.createTextNode('#hiker-icon'))
+      placemarkElement.appendChild(styleUrlElement)
+      
+      pointElement = kmlDoc.createElement('Point')
+      placemarkElement.appendChild(pointElement)
+      
+      coordinates = extractCoord(row)
+      coorElement = kmlDoc.createElement('coordinates')
+      coorElement.appendChild(kmlDoc.createTextNode(coordinates))
+      pointElement.appendChild(coorElement)
+      return placemarkElement

@@ -142,3 +142,134 @@ placemark요소, styleUrl 요소, Point요소를 만들고 csv에서 위도,경�
 
 최종 파일을 여기에 올린다. [csv 파일](https://github.com/cchamchi/images/blob/master/09071047simple.csv)   [python 파일](https://github.com/cchamchi/images/blob/master/gps2kml.py)
 
+
+## 3차원 경로 표시
+
+앞의 예제는 이동 경로를 표시 하는 방법이 이다. 캔위성이 비행하는 3차원 경로를 보려면 새로운 kml을 만들어 보자
+
+document 요소 안에 아래 요소를 추가 하자. 노란색 기둥과 녹색 기둥으로 표시된다.
+
+    <Style id="yellowLineGreenPoly">
+       <LineStyle>
+         <color>7f00ffff</color>
+         <width>4</width>
+       </LineStyle>
+     <PolyStyle>
+         <color>7f00ff00</color>
+     </PolyStyle>
+    </Style> 
+    <Placemark>
+      <name>Absolute Extruded</name>
+      <description>Transparent green wall with yellow outlines</description>
+      <styleUrl>#yellowLineGreenPoly</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>absolute</altitudeMode>
+        <coordinates> 127.0653457,37.2894706,162.2
+        127.0653686,37.2894783,150.5
+        127.0653991,37.2894821,140.4
+        127.0654373,37.289505,131.2
+        127.0654754,37.2895202,123.7
+        127.0654983,37.2895202,118
+        127.0655364,37.289505,113.3
+        127.0655593,37.289463,111.2
+        127.0655899,37.2894172,110.1
+        127.065628,37.2893867,108.3
+        127.0656661,37.2893524,107
+        127.0657043,37.2893257,105.7
+        127.0657577,37.2893066,104
+        127.0657958,37.289299,102.7
+        127.0658187,37.2893142,101
+        127.0657958,37.2893142,99.1
+        127.0659561,37.289257,72.3 </coordinates>
+      </LineString> 
+    </Placemark>
+
+파이선 코드는 아래와 같다 전체 코드는 [여기](https://github.com/cchamchi/images/blob/master/gps2kml2.py)를 참고하자
+
+    def createKML(csvReader, fileName, order):
+      # This constructs the KML document from the CSV file.
+      kmlDoc = xml.dom.minidom.Document()
+      
+      kmlElement = kmlDoc.createElementNS('http://www.opengis.net/kml/2.2', 'kml')
+      kmlElement.setAttribute('xmlns','http://www.opengis.net/kml/2.2')
+      kmlElement = kmlDoc.appendChild(kmlElement)
+      documentElement = kmlDoc.createElement('Document')
+      documentElement = kmlElement.appendChild(documentElement)
+      
+      nameElement = kmlDoc.createElement('name')
+      nameElement.appendChild(kmlDoc.createTextNode('Cansat Flight 3D path'))
+      documentElement.appendChild(nameElement)
+      
+      styleIdElement = kmlDoc.createElement('Style')
+      styleIdElement.setAttribute('id',"yellowLineGreenPoly")
+      documentElement.appendChild(styleIdElement)
+      
+      lineStyleElement = kmlDoc.createElement('LineStyle')
+      styleIdElement.appendChild(lineStyleElement)
+      
+      colorElement = kmlDoc.createElement('color')
+      colorElement.appendChild(kmlDoc.createTextNode('7f00ffff'))
+      lineStyleElement.appendChild(colorElement)
+
+      widthElement = kmlDoc.createElement('width')
+      widthElement.appendChild(kmlDoc.createTextNode('4'))
+      lineStyleElement.appendChild(widthElement)
+      
+      polyStyleElement = kmlDoc.createElement('PolyStyle')
+      styleIdElement.appendChild(polyStyleElement)
+      
+      colorElement = kmlDoc.createElement('color')
+      colorElement.appendChild(kmlDoc.createTextNode('7f00ff00'))
+      polyStyleElement.appendChild(colorElement)  
+     
+        
+      placemarkElement = kmlDoc.createElement('Placemark')
+      documentElement.appendChild(placemarkElement)
+      
+      styleUrlElement = kmlDoc.createElement('styleUrl')
+      styleUrlElement.appendChild(kmlDoc.createTextNode('#yellowLineGreenPoly'))
+      placemarkElement.appendChild(styleUrlElement)  
+      
+      lineStringElement = kmlDoc.createElement('LineString')
+      placemarkElement.appendChild(lineStringElement)  
+      
+      extrudeElement = kmlDoc.createElement('extrude')
+      extrudeElement.appendChild(kmlDoc.createTextNode('1'))
+      lineStringElement.appendChild(extrudeElement)   
+      
+      tessellateElement = kmlDoc.createElement('tessellate')
+      tessellateElement.appendChild(kmlDoc.createTextNode('1'))
+      lineStringElement.appendChild(tessellateElement) 
+      
+      altitudeModeElement = kmlDoc.createElement('altitudeMode')
+      altitudeModeElement.appendChild(kmlDoc.createTextNode('absolute'))
+      lineStringElement.appendChild(altitudeModeElement)   
+
+      # Skip the header line.  
+      csvReader.next()
+      
+      coordinatesElement = kmlDoc.createElement('coordinates')
+      
+      for row in csvReader:
+        coordinatesElement.appendChild(kmlDoc.createTextNode(extractCoord(row)))
+        
+      lineStringElement.appendChild(coordinatesElement)   
+      
+
+
+      kmlFile = open(fileName, 'w')
+      kmlFile.write(kmlDoc.toprettyxml('  ', newl = '\n', encoding = 'utf-8'))
+
+아래 로그를 이용하여 구글 어스에서 직접 그려 보자
+
+[cansat log파일](https://github.com/cchamchi/images/blob/master/20180623log.csv)
+
+[경로 kml](https://github.com/cchamchi/images/blob/master/20180623log.kml)
+
+[3D경로 kml](https://github.com/cchamchi/images/blob/master/20180623log_3D.kml)
+
+구글 어스에서 두개의 kml 파일을 함께 그리면 아래 처럼 3차원 비행 경로를 분석할수 있다.
+
+![](https://github.com/cchamchi/images/blob/master/cansat%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8.png)

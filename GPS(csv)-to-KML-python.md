@@ -273,3 +273,14 @@ document 요소 안에 아래 요소를 추가 하자. 노란색 기둥과 녹�
 구글 어스에서 두개의 kml 파일을 함께 그리면 아래 처럼 3차원 비행 경로를 분석할수 있다.
 
 ![](https://github.com/cchamchi/images/blob/master/cansat%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8.png)
+
+
+## Fly to
+
+구글 어스의 놀라운 기능이 더 있다. 위도, 경도, 고도, 방향각을 넣어 주면 캔위성이 낙하하면서 보는 view를 그대로 시뮬레이션 가능하다.
+
+[요건 파이선 코드](https://github.com/cchamchi/images/blob/master/gps2kml_Flytogo.py)
+
+[flyto kml](https://github.com/cchamchi/images/blob/master/20180623log_Flyto.kml)
+
+

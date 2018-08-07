@@ -319,3 +319,8 @@ http://www.onlineconversion.com/map_greatcircle_bearings.htm
     Final Bearing:0.52
 
 
+여기도 쓸만한것 같음 NeoGPS에서 사용함
+
+https://www.movable-type.co.uk/scripts/latlong.html
+
+
